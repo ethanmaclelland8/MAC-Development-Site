@@ -1,14 +1,284 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>MAC Development Co. | Property Management</title>
-    <meta name="description" content="MAC Development Co. provides residential property management and short-term rentals across New England. Secure online payments, 24/7 maintenance, and tenant portal." />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MAC Development Co. — Rental homes in Mansfield &amp; Willimantic, CT</title>
+<meta name="description" content="MAC Development Co. renovates and manages its own rental homes in Mansfield and Willimantic, Connecticut. Residents deal directly with the owner. Pay rent, request maintenance, or ask about a home.">
+<link rel="canonical" href="https://mac-dev.co/">
+<meta name="theme-color" content="#0b2a4a">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mac-dev.co/">
+<meta property="og:title" content="MAC Development Co. — Rental homes in eastern Connecticut">
+<meta property="og:description" content="Renovated homes in Mansfield and Willimantic, CT, managed directly by the owner.">
+<meta property="og:image" content="https://mac-dev.co/images/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/archivo-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "RealEstateAgent",
+  "name": "MAC Development Co.",
+  "url": "https://mac-dev.co/",
+  "email": "ethan@mac-dev.co",
+  "telephone": "+1-860-608-8375",
+  "foundingDate": "2019",
+  "founder": { "@type": "Person", "name": "Ethan MacLelland", "url": "https://www.ethanm.me/" },
+  "address": { "@type": "PostalAddress", "postOfficeBoxNumber": "220", "addressLocality": "Mansfield", "addressRegion": "CT", "postalCode": "06268", "addressCountry": "US" },
+  "areaServed": ["Mansfield, CT", "Willimantic, CT"]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="MAC Development Co., home">
+      <span class="logo-mark" aria-hidden="true">MAC</span>
+      <span class="logo-text">MAC Development Co.<small>Mansfield, Connecticut</small></span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#homes">Homes</a>
+      <a href="#residents">Residents</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn-blue" href="#residents">Pay rent</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <div class="eyebrow">Mansfield · Storrs · Willimantic, CT</div>
+        <h1>Renovated homes, managed by the owner.</h1>
+        <p class="lead">MAC Development Co. buys houses that need real work, renovates them, and rents them out. Residents deal directly with the owner — not a management company.</p>
+        <div class="actions">
+          <a class="btn btn-white" href="#residents">Pay rent</a>
+          <a class="btn btn-ghost" href="#contact">Ask about a home</a>
+        </div>
+      </div>
+      <figure>
+        <img src="images/vinton-exterior-after.jpg"
+             srcset="images/thumb/vinton-exterior-after.jpg 900w, images/vinton-exterior-after.jpg 2000w"
+             sizes="(max-width: 860px) 100vw, 540px"
+             width="2000" height="1500" alt="The Tudor, a renovated Victorian Tudor rental home, at sunset" fetchpriority="high">
+        <figcaption>The Tudor, Mansfield — renovated 2019–2020</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="facts" aria-label="At a glance">
+    <div class="wrap">
+      <div class="fact"><strong>Since 2019</strong><span>Renovating and renting our own homes</span></div>
+      <div class="fact"><strong>Direct to the owner</strong><span>Questions and repairs come straight to us</span></div>
+      <div class="fact"><strong>Near UConn</strong><span>Homes in Mansfield, Storrs and Willimantic</span></div>
+    </div>
+  </div>
+
+  <!-- ===== HOMES =====
+       One card per house. To change a status, edit the "status" line:
+       class="status leased" + "Leased", or class="status" + "Available [month]". -->
+  <section class="section" id="homes">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Our homes</div>
+        <h2>Our four homes</h2>
+        <p>Every house was bought as a project and renovated by us.</p>
+      </div>
+      <div class="homes">
+        <article class="home">
+          <img src="images/thumb/vinton-exterior-after.jpg" width="900" height="675" alt="The Tudor at sunset" loading="lazy" decoding="async">
+          <div class="home-body">
+            <h3>The Tudor</h3>
+            <div class="home-town">Mansfield, CT</div>
+            <ul class="home-facts"><li>Victorian Tudor</li><li>6 bed</li><li>3 bath</li></ul>
+            <div class="status leased">Leased</div>
+          </div>
+        </article>
+        <article class="home">
+          <img src="images/thumb/pool-aerial.jpg" width="480" height="319" alt="Aerial view of the Colonial and its in-ground pool" loading="lazy" decoding="async">
+          <div class="home-body">
+            <h3>The Colonial</h3>
+            <div class="home-town">Mansfield, CT</div>
+            <ul class="home-facts"><li>Colonial</li><li>In-ground pool</li></ul>
+            <div class="status leased">Leased</div>
+          </div>
+        </article>
+        <article class="home">
+          <img src="images/thumb/trap-exterior-after.jpg" width="900" height="600" alt="The Cape after renovation" loading="lazy" decoding="async">
+          <div class="home-body">
+            <h3>The Cape</h3>
+            <div class="home-town">Willimantic, CT</div>
+            <ul class="home-facts"><li>Cape</li><li>Fully renovated</li></ul>
+            <div class="status leased">Leased</div>
+          </div>
+        </article>
+        <article class="home">
+          <img src="images/thumb/church-exterior-after.jpg" width="900" height="675" alt="St. Joseph's, a 1935 stone church converted to a home" loading="lazy" decoding="async">
+          <div class="home-body">
+            <h3>The Church</h3>
+            <div class="home-town">Mansfield, CT</div>
+            <ul class="home-facts"><li>1935 stone church</li><li>4 bed</li><li>2 bath</li></ul>
+            <div class="status">Not currently available</div>
+          </div>
+        </article>
+      </div>
+      <p class="homes-note">Nothing is open right now. <a href="#contact">Send a note</a> and we'll let you know when a home becomes available.</p>
+    </div>
+  </section>
+
+  <!-- ===== RESIDENTS =====
+       Tenants send money to exactly what is shown here. Double-check every handle. -->
+  <section class="section section-tint" id="residents">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">For residents</div>
+        <h2>Pay rent</h2>
+        <p>Rent is due on the 1st of each month. Use whichever method is easiest.</p>
+      </div>
+
+      <div class="pay">
+        <div class="card">
+          <h3>Zelle</h3>
+          <p class="how">From your bank's app, send to:</p>
+          <div class="handle"><span>macdevelopment</span><button class="copy" type="button" data-copy="macdevelopment">Copy</button></div>
+        </div>
+        <div class="card">
+          <h3>Venmo</h3>
+          <p class="how">In the Venmo app, pay:</p>
+          <div class="handle"><span>@ethandm8</span><button class="copy" type="button" data-copy="@ethandm8">Copy</button></div>
+        </div>
+        <div class="card">
+          <h3>Check or money order</h3>
+          <p class="how">Payable to <strong>Ethan MacLelland</strong>, mailed to:</p>
+          <address class="address"><strong>P.O. Box 220</strong><br>Mansfield, CT 06268</address>
+        </div>
+      </div>
+
+      <div class="pay-notes">
+        <div class="card note">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V21H3z"/><path d="M9 21v-6h6v6"/></svg>
+          <p><strong>Put your property address in the memo or note</strong> so we can match your payment to your home.</p>
+        </div>
+        <div class="card urgent">
+          <h3>Maintenance</h3>
+          <p>No heat, a leak or no water? Call right away:</p>
+          <p><a href="tel:+18606088375">(860) 608-8375</a></p>
+          <p>For anything else, email <a href="mailto:ethan@mac-dev.co" style="font-size:inherit;font-family:inherit;font-weight:600">ethan@mac-dev.co</a> or use the form below.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section" id="about">
+    <div class="wrap about">
+      <img src="images/thumb/church-greatroom-after.jpg" width="900" height="675" alt="The great room inside the converted stone church" loading="lazy" decoding="async">
+      <div>
+        <div class="eyebrow">About</div>
+        <h2>One owner, start to finish</h2>
+        <p>MAC Development Co. was founded in 2019 by Ethan MacLelland, a UConn mechanical engineer. We buy houses that need real work — new systems, new kitchens and baths, sometimes a whole new use, like the 1935 stone church on Stafford Road — and then rent and look after them ourselves.</p>
+        <p>We only work on our own homes. We don't take on outside renovation or construction jobs.</p>
+        <p><a href="https://www.ethanm.me/" target="_blank" rel="noopener">See Ethan's projects →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT =====
+       The form sends to ethan@mac-dev.co through FormSubmit (formsubmit.co).
+       The first message triggers a one-time "Activate" email — click it once. -->
+  <section class="section section-tint" id="contact">
+    <div class="wrap contact">
+      <div>
+        <div class="eyebrow">Contact</div>
+        <h2>Get in touch</h2>
+        <p style="color:var(--body);font-size:18px;margin:14px 0 0">Questions about a home, a payment or a repair.</p>
+        <ul class="contact-list">
+          <li><span>Phone</span><a href="tel:+18606088375">(860) 608-8375</a></li>
+          <li><span>Email</span><a href="mailto:ethan@mac-dev.co">ethan@mac-dev.co</a></li>
+          <li><span>Mail</span><b>P.O. Box 220, Mansfield, CT 06268</b></li>
+        </ul>
+      </div>
+      <div>
+        <div class="sent" id="sent" role="status" hidden>Thanks — your message is on its way. We'll get back to you soon.</div>
+        <form class="form" id="contact-form" action="https://formsubmit.co/ethan@mac-dev.co" method="POST">
+          <input type="hidden" name="_subject" value="New message from mac-dev.co">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_next" value="https://mac-dev.co/?sent=1#contact">
+          <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="row">
+            <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+            <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+          </div>
+          <div class="row">
+            <div class="field"><label for="f-phone">Phone <span style="font-weight:400;color:var(--muted)">(optional)</span></label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+            <div class="field"><label for="f-topic">About</label>
+              <select id="f-topic" name="topic">
+                <option>Renting a home</option>
+                <option>Maintenance request</option>
+                <option>Payment question</option>
+                <option>Something else</option>
+              </select>
+            </div>
+          </div>
+          <div class="field"><label for="f-msg">Message</label><textarea id="f-msg" name="message" required placeholder="If you live in one of our homes, include the address."></textarea></div>
+          <button class="btn btn-blue" type="submit">Send message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© <span id="year">2026</span> MAC Development Co. · Mansfield, Connecticut</span>
+    <span><a href="#residents">Pay rent</a> · <a href="#contact">Contact</a> · <a href="https://www.ethanm.me/" target="_blank" rel="noopener">ethanm.me</a></span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  document.documentElement.classList.add('js');
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  /* Mobile menu */
+  var btn = document.querySelector('.menu-btn'), nav = document.getElementById('nav');
+  function setMenu(open) { nav.classList.toggle('open', open); btn.setAttribute('aria-expanded', open); btn.textContent = open ? 'Close' : 'Menu'; }
+  btn.addEventListener('click', function () { setMenu(!nav.classList.contains('open')); });
+  nav.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+
+  /* Copy buttons for payment handles */
+  document.querySelectorAll('[data-copy]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var text = b.getAttribute('data-copy');
+      var done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 1600); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, function () { b.textContent = text; });
+      } else { b.textContent = text; }
+    });
+  });
+
+  /* Thank-you note after the contact form */
+  if (/[?&]sent=1/.test(location.search)) {
+    document.getElementById('sent').hidden = false;
+    document.getElementById('contact-form').hidden = true;
+  }
+})();
+</script>
+</body>
 </html>

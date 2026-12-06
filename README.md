@@ -1,16 +1,17 @@
-# React + Vite
+# mac-dev.co
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Website for MAC Development Co. — plain HTML/CSS, published to GitHub Pages by `.github/workflows/deploy.yml` on every push to `main`. No build step.
 
-Currently, two official plugins are available:
+## Edit
+Everything is in `index.html`, in order: header → hero → homes → residents (pay rent) → about → contact → footer. Each section starts with a `<!-- ===== NAME ===== -->` comment.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **A home's status:** in the Homes section, change `Leased` to e.g. `Available June 2027` and remove the word `leased` from that line's `class="status leased"`.
+- **Payment details:** Residents section. Tenants send money to exactly what's shown — double-check after any change.
+- **Colors and fonts:** the `:root` block at the top of `styles.css`.
+- **Photos:** put a page-size copy in `images/thumb/` and a large copy in `images/`.
 
-## React Compiler
+## Contact form
+Sends to ethan@mac-dev.co through [FormSubmit](https://formsubmit.co). The first message triggers a one-time "Activate" email to that address — click it once.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Resident portal
+The earlier React resident portal (logins, Stripe ACH) is kept on the `site-rebuild` branch if it's ever needed again.
